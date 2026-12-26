@@ -1,0 +1,2 @@
+# Mini-pubg
+Yeterki oynayın
